@@ -3,138 +3,66 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Arif Basha's personal portfolio – aspiring web developer and 2027 B.Tech graduate.">
-  <title>Arif Basha | Web Developer Portfolio</title>
+  <meta name="description" content="A clean, responsive login page UI built with HTML, CSS and JavaScript.">
+  <title>Sign In | Nova</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header">
-    <nav class="navbar container" aria-label="Main navigation">
-      <a class="logo" href="#home" aria-label="Arif Basha home">ARIF<span>.</span></a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a class="nav-cta" href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero container" id="home">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> OPEN TO LEARNING & OPPORTUNITIES</p>
-        <h1>Hi, I'm <span>Arif Basha.</span></h1>
-        <h2>Aspiring Web Developer</h2>
-        <p class="intro">I’m a B.Tech student from the 2027 graduating batch with an interest in web development. I enjoy learning new technologies, solving problems, and turning ideas into clean, user-friendly web experiences.</p>
-        <div class="hero-actions">
-          <a class="button primary" href="#projects">Explore My Work <span aria-hidden="true">↗</span></a>
-          <a class="button secondary" href="#contact">Get in Touch</a>
-        </div>
-        <div class="quick-facts">
-          <div><strong>2027</strong><span>Graduating batch</span></div>
-          <div><strong>Web</strong><span>Development interest</span></div>
-          <div><strong>Curious</strong><span>Always learning</span></div>
-        </div>
+  <main class="page-shell">
+    <section class="visual-panel" aria-label="Welcome">
+      <div class="brand"><span class="brand-mark">N</span><span>nova</span></div>
+      <div class="visual-copy">
+        <span class="eyebrow">YOUR SPACE. YOUR PACE.</span>
+        <h1>Make room for<br><span>what matters.</span></h1>
+        <p>A simpler way to stay focused, organized, and connected to your work.</p>
       </div>
-      <div class="hero-visual">
-        <div class="portrait-frame">
-          <img src="assets/arif-basha.webp" alt="Portrait of Arif Basha">
-        </div>
-        <div class="floating-note"><span class="note-icon">✦</span><span><strong>Learning by building</strong><small>One project at a time</small></span></div>
-        <div class="decor decor-one"></div>
-        <div class="decor decor-two"></div>
-      </div>
+      <div class="visual-footer"><span class="dot"></span> A calmer way to work</div>
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
     </section>
 
-    <section class="section container" id="about">
-      <div class="section-heading">
-        <p class="eyebrow">A LITTLE ABOUT ME</p>
-        <h2>Building skills with <span>curiosity.</span></h2>
-      </div>
-      <div class="about-layout">
-        <div class="about-copy">
-          <p>I am pursuing my B.Tech at <strong>Srinivasa Ramanujan Institute of Technology</strong> and belong to the 2027 graduating batch. I am interested in creating accessible, responsive websites and improving my development skills through practical work.</p>
-          <p>I value continuous learning, a positive attitude, and taking the time to understand a problem before solving it. I’m looking forward to applying what I learn in real-world projects and collaborating with a team.</p>
+    <section class="form-panel">
+      <div class="mobile-brand"><span class="brand-mark">N</span><span>nova</span></div>
+      <div class="form-wrap">
+        <div class="heading">
+          <span class="eyebrow">WELCOME BACK</span>
+          <h2>Sign in to your account</h2>
+          <p>Enter your details below to continue.</p>
         </div>
-        <aside class="about-highlight">
-          <span class="highlight-mark">“</span>
-          <p>Stay curious. Keep learning. Build with purpose.</p>
-          <span class="highlight-caption">MY APPROACH</span>
-        </aside>
-      </div>
-    </section>
 
-    <section class="section skills-section" id="skills">
-      <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">TOOLS & TECHNOLOGIES</p>
-          <h2>Skills I'm developing</h2>
-          <p class="section-subtitle">A practical foundation that I continue to strengthen through exercises and projects.</p>
-        </div>
-        <div class="skills-grid">
-          <article class="skill-card"><span class="skill-icon">⌘</span><h3>HTML5</h3><p>Semantic page structure</p><span class="skill-level">Foundation</span></article>
-          <article class="skill-card"><span class="skill-icon">✳</span><h3>CSS3</h3><p>Styling and responsive layouts</p><span class="skill-level">Foundation</span></article>
-          <article class="skill-card"><span class="skill-icon">JS</span><h3>JavaScript</h3><p>DOM and interactive behaviour</p><span class="skill-level">Learning</span></article>
-          <article class="skill-card"><span class="skill-icon">Py</span><h3>Python</h3><p>Programming fundamentals</p><span class="skill-level">Learning</span></article>
-          <article class="skill-card"><span class="skill-icon">DB</span><h3>SQL</h3><p>Database query fundamentals</p><span class="skill-level">Learning</span></article>
-          <article class="skill-card"><span class="skill-icon">◎</span><h3>Problem Solving</h3><p>Logical thinking and debugging</p><span class="skill-level">Practicing</span></article>
-        </div>
-      </div>
-    </section>
+        <form id="loginForm" novalidate>
+          <label for="email">Email address</label>
+          <div class="input-wrap">
+            <span class="input-icon" aria-hidden="true">✉</span>
+            <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+          </div>
+          <p class="error" id="emailError" aria-live="polite"></p>
 
-    <section class="section container" id="projects">
-      <div class="section-heading">
-        <p class="eyebrow">SELECTED WORK</p>
-        <h2>Projects</h2>
-        <p class="section-subtitle">A growing collection of practical work. More projects will be added as I build and learn.</p>
-      </div>
-      <div class="project-grid">
-        <article class="project-card">
-          <div class="project-top"><span class="project-index">01 / WEB DESIGN</span><span class="project-arrow">↗</span></div>
-          <div class="project-visual portfolio-visual"><span>AB<span class="visual-dot">.</span></span></div>
-          <h3>Personal Portfolio Website</h3>
-          <p>A responsive personal website presenting my introduction, education, skills, projects and contact information.</p>
-          <div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
-        </article>
-        <article class="project-card">
-          <div class="project-top"><span class="project-index">02 / JAVASCRIPT</span><span class="project-arrow">↗</span></div>
-          <div class="project-visual todo-visual"><div class="mini-window"><span class="mini-line"></span><span class="mini-task"></span><span class="mini-task short"></span><span class="mini-task"></span></div></div>
-          <h3>To-Do List Web App</h3>
-          <p>A task management application planned with add, complete and delete actions, plus browser local storage.</p>
-          <div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
-          <span class="in-progress">In progress</span>
-        </article>
-      </div>
-    </section>
+          <div class="password-label">
+            <label for="password">Password</label>
+            <a href="#" id="forgotLink">Forgot password?</a>
+          </div>
+          <div class="input-wrap">
+            <span class="input-icon lock" aria-hidden="true">⌑</span>
+            <input id="password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required minlength="6">
+            <button class="toggle-password" type="button" id="togglePassword" aria-label="Show password">Show</button>
+          </div>
+          <p class="error" id="passwordError" aria-live="polite"></p>
 
-    <section class="contact-section" id="contact">
-      <div class="container contact-inner">
-        <p class="eyebrow">HAVE A PROJECT IN MIND?</p>
-        <h2>Let's connect and<br><span>build something useful.</span></h2>
-        <p>I’m open to learning opportunities, project collaboration and connecting with people in technology.</p>
-        <a class="button light-button" href="mailto:YOUR_EMAIL@example.com">Email Me ↗</a>
-        <div class="social-links">
-          <!-- Replace these sample details with your real profile links before publishing. -->
-          <a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-          <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-        </div>
+          <label class="remember"><input type="checkbox" id="remember"> <span>Remember me</span></label>
+          <button class="submit-btn" type="submit">Sign in <span aria-hidden="true">→</span></button>
+          <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="divider"><span>OR</span></div>
+        <button class="google-btn" type="button" id="googleButton"><span class="google-g">G</span> Continue with Google</button>
+        <p class="signup">Don't have an account? <a href="#" id="signupLink">Create account</a></p>
+        <p class="terms">By continuing, you agree to our <a href="#">Terms</a> and <a href="#">Privacy Policy</a>.</p>
       </div>
     </section>
   </main>
-
-  <footer class="footer">
-    <div class="container footer-inner">
-      <a class="logo" href="#home">ARIF<span>.</span></a>
-      <p>© <span id="year"></span> Arif Basha. Designed and built with care.</p>
-      <a href="#home" class="back-top">Back to top ↑</a>
-    </div>
-  </footer>
   <script src="script.js"></script>
 </body>
 </html>
